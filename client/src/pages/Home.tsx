@@ -83,7 +83,7 @@ export default function Home() {
             {/* Using a tech/abstract/business strategy image from Unsplash */}
             {/* business meeting strategy planning modern office glass */}
             <img 
-              src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&q=80&w=2940" 
+              src="/images/hero-business.jpg" 
               alt="Strategy Planning Session" 
               className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
             />

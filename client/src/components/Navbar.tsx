@@ -45,7 +45,7 @@ export function Navbar() {
             />
           </div>
           <span className={`font-display font-bold text-xl tracking-tight transition-colors ${isScrolled ? 'text-foreground' : 'text-foreground'}`}>
-            Bigfoot<span className="text-cyan-500">Strategy</span>
+            Bigfoot<span className="text-cyan-500"> Strategy Labs</span>
           </span>
         </Link>
 
