@@ -3,6 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight, BarChart2, Lightbulb, TrendingUp, CheckCircle, Target, Users } from "lucide-react";
+import heroLogo from "@assets/Final_Bigfoot_Logo_Content_1771725820814.png";
 
 const fadeIn = {
   initial: { opacity: 0, y: 20 },
@@ -83,9 +84,9 @@ export default function Home() {
             {/* Using a tech/abstract/business strategy image from Unsplash */}
             {/* business meeting strategy planning modern office glass */}
             <img 
-              src="/images/hero-business.jpg" 
-              alt="Strategy Planning Session" 
-              className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+              src={heroLogo} 
+              alt="Bigfoot Strategy Labs" 
+              className="w-full h-full object-contain p-8 transition-transform duration-700 group-hover:scale-105"
             />
             <div className="absolute bottom-0 left-0 p-8 z-20">
               <div className="flex items-center gap-2 text-cyan-400 mb-2 font-medium">
